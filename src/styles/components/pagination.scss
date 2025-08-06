@@ -1,0 +1,90 @@
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0 0;
+}
+
+.pagination-controls {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pagination-button {
+  width: 100%;
+  height: 100%;
+  max-width: 36px;
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $c-pagination-button-bg;
+  border-radius: $border-radius;
+  color: $c-pagination-button-text;
+  transition: 0.2s ease-in-out;
+
+  &.active {
+    background-color: $c-pagination-button-active-bg;
+  }
+
+  &:disabled {
+    background-color: $c-pagination-button-disabled-bg;
+    cursor: default;
+  }
+
+  &:not(:disabled):hover {
+    background-color: $c-pagination-button-hover-bg;
+  }
+}
+
+.pagination-arrow {
+  width: 100%;
+  height: 100%;
+  max-width: 24px;
+  aspect-ratio: 1;
+  fill: $c-pagination-arrow;
+}
+
+.pagination-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pagination-dropdown-label {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.pagination-dropdown-wrapper {
+  position: relative;
+}
+
+.pagination-dropdown-select {
+  appearance: none;
+  padding: 10px 36px 10px 10px;
+  border: 1px solid $c-pagination-dropdown-border;
+  border-radius: $border-radius;
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  &:hover,
+  &:focus {
+    border-color: $c-pagination-dropdown-border-hover;
+  }
+}
+
+.pagination-dropdown-arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 100%;
+  height: 100%;
+  max-width: 16px;
+  max-height: 16px;
+  pointer-events: none;
+  transform: translateY(-50%);
+  stroke: $c-pagination-dropdown-arrow;
+}

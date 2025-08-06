@@ -1,0 +1,52 @@
+.radio-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.radio-group-label {
+  position: relative;
+  cursor: pointer;
+  line-height: 1.5;
+  padding: 0 0 0 30px;
+}
+
+.radio-group-input {
+  display: none;
+}
+
+.radio-group-checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 24px;
+  aspect-ratio: 1;
+  border: 1px solid $c-radio-checkmark-border;
+  border-radius: 50%;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    max-width: 14px;
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+  }
+}
+
+.radio-group-input:checked ~ .radio-group-checkmark {
+  border-color: $c-radio-checkmark-checked-border;
+
+  &::after {
+    background-color: $c-radio-checkmark;
+  }
+}
+
+.radio-group-text {
+  user-select: none;
+}

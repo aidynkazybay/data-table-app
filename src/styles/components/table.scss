@@ -1,0 +1,67 @@
+$accessors: (
+  id: 5%,
+  fullName: 20%,
+  date: 15%,
+  status: 10%,
+  category: 10%,
+  description: 25%,
+  productType: 15%,
+);
+
+.table {
+  width: 100%;
+  font-size: 20px;
+}
+
+.table-header {
+  position: sticky;
+  top: 0;
+  background-color: $c-table-heading-bg;
+  color: $c-table-heading-text;
+
+  @each $accessor, $value in $accessors {
+    &-#{$accessor} {
+      width: $value;
+    }
+  }
+}
+
+.table-header-inner {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  padding: 20px 10px;
+  position: relative;
+
+  &.arrows {
+    cursor: pointer;
+
+    &::after {
+      content: "\2195";
+      opacity: 0.4;
+    }
+
+    &.asc::after {
+      content: "\2191";
+      opacity: 1;
+    }
+
+    &.desc::after {
+      content: "\2193";
+      opacity: 1;
+    }
+  }
+}
+
+.table-header-fullName .table-header-inner {
+  justify-content: flex-start;
+}
+
+.table-data {
+  border: 1px solid $c-table-border;
+  padding: 20px 10px;
+
+  &:not(.table-data-fullName) {
+    text-align: center;
+  }
+}

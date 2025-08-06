@@ -1,0 +1,72 @@
+$c-white: #FFFFFF;
+$c-black: #000000;
+$c-green: #5CE65C;
+$c-red: #FF2400;
+
+$c-white-smoke: #F9FAFB;
+$c-jet-black: #1F2937;
+
+$c-indigo-blue: #4F46E5;
+$c-vivid-indigo: #3730A3;
+$c-slate-grey: #6B7280;
+
+$c-royal-blue: #2563EB;
+$c-dark-royal-blue: #1E40AF;
+
+$c-medium-grey: #D1D5DB;
+
+$c-error-message: $c-red;
+
+// Body
+$c-body-bg: $c-white-smoke;
+$c-body-text: $c-jet-black;
+
+// Headings
+$c-heading: $c-jet-black;
+
+// Table
+$c-table-border: $c-medium-grey;
+$c-table-heading-bg: $c-royal-blue;
+$c-table-heading-text: $c-white;
+
+// Pagination
+$c-pagination-button-bg: $c-royal-blue;
+$c-pagination-button-text: $c-white;
+$c-pagination-button-disabled-bg: $c-slate-grey;
+$c-pagination-button-hover-bg: $c-dark-royal-blue;
+$c-pagination-button-active-bg: $c-dark-royal-blue;
+$c-pagination-arrow: $c-white;
+
+$c-pagination-dropdown-border: $c-medium-grey;
+$c-pagination-dropdown-border-hover: $c-royal-blue;
+$c-pagination-dropdown-border-focus: $c-royal-blue;
+$c-pagination-dropdown-arrow: $c-jet-black;
+
+// Form
+$c-form-button-bg: $c-royal-blue;
+$c-form-button-text: $c-white;
+$c-form-button-hover-bg: $c-dark-royal-blue;
+
+// Text input
+$c-text-input-border: $c-medium-grey;
+$c-text-input-bg: $c-white;
+
+// Radio
+$c-radio-checkmark-border: $c-slate-grey;
+$c-radio-checkmark-checked-border: $c-royal-blue;
+$c-radio-checkmark: $c-royal-blue;
+
+// Multi select dropdown
+$c-multi-select-dropdown-border: $c-medium-grey;
+$c-multi-select-dropdown-bg: $c-white;
+$c-multi-select-dropdown-menu-bg: $c-white;
+$c-multi-select-dropdown-menu-border: $c-medium-grey;
+$c-multi-select-dropdown-menu-shadow: rgba($c-black, 0.1);
+$c-multi-select-dropdown-option-hover-bg: $c-white-smoke;
+$c-multi-select-dropdown-checkmark-border: $c-slate-grey;
+$c-multi-select-dropdown-checkmark-checked-border: $c-royal-blue;
+$c-multi-select-dropdown-checkmark: $c-green;
+
+// Date input
+$c-date-input-border: $c-medium-grey;
+$c-date-input-bg: $c-white;

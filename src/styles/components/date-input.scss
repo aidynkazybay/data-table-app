@@ -1,0 +1,24 @@
+.date-input {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $c-date-input-bg;
+  border: 1px solid $c-date-input-border;
+  border-radius: $border-radius;
+  cursor: pointer;
+  padding: 15px 20px;
+}
+
+.date-input-field {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  cursor: pointer;
+  opacity: 0;
+  padding: 0;
+  pointer-events: none;
+}

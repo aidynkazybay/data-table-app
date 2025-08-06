@@ -1,0 +1,9 @@
+.container {
+  width: 100%;
+  max-width: $container-width;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin: 60px auto;
+  padding: 0 $container-padding-x;
+}
